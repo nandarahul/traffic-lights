@@ -1,0 +1,10 @@
+an intersection with 4 traffic lights.
+the traffic lights have to be controlled by a central system. we can't let each light to be
+initialized with a timer and hope that they run in a synchronized manner. that's a recipe for
+disaster. a central system should have complete control over the lights and there needs to be
+strong validations and fallbacks in place to prevent accidents. 
+each light should have a unique id.
+it would nice to show traffic flowing through the intersection as well. 
+at a given time, only one traffic light should be green. 
+
+we start with initializing the lights. 
