@@ -8,7 +8,7 @@ from render import Renderer
 class TrafficLightController:
     # we only need to configure the duration of yellow and green for each light
     light_config: dict[int, dict[Color, int]]
-    default_duration: dict[Color, int] = {Color.YELLOW: 3, Color.GREEN: 15}
+    default_duration: dict[Color, int] = {Color.YELLOW: 3, Color.GREEN: 5}
     light_switch_buffer: int = 1 # time in seconds to wait between different TrafficLight color changes
 
     def __init__(self, lights: List[TrafficLight], light_switch_buffer: int = 1):
